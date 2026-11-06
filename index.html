@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="A fictional printmaker's portfolio with procedural double-layer prints.">
+  <title>Ink Current | Selected prints</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><strong>Ink Current</strong><span>Prints by fictional artist Ina Rivet</span></header>
+    <div class="heading"><h1>Under the ink</h1><p>Three studies in interference. Drag across each print to uncover its second plate.</p></div>
+    <section class="gallery" aria-labelledby="work-title">
+      <div class="viewer">
+        <canvas id="print" width="1080" height="660" role="img" aria-label="Procedurally drawn print. Use the Reveal plate button to show the other layer."></canvas>
+        <div class="controls">
+          <button id="reveal" type="button" aria-pressed="false">Reveal full plate</button>
+          <button id="reset" type="button">Clear brush marks</button>
+        </div>
+      </div>
+      <div class="caption">
+        <div class="navigation" role="group" aria-label="Prints">
+          <button type="button" data-print="0" aria-pressed="true">01</button>
+          <button type="button" data-print="1" aria-pressed="false">02</button>
+          <button type="button" data-print="2" aria-pressed="false">03</button>
+        </div>
+        <h2 id="work-title"></h2>
+        <p id="description"></p>
+        <p class="credit">Each plate is drawn in your browser.</p>
+      </div>
+    </section>
+    <p id="status" class="sr-only" role="status"></p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,32 @@
+:root {
+  font: 100%/1.52 "Trebuchet MS", sans-serif;
+  color: #2a1a81;
+  background: #ffdf63;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(1190px, calc(100% - 2.6rem)); margin: auto; }
+header { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding-block: 1.2rem; }
+header strong { font-size: 1.1rem; }
+header span { font-size: .84rem; text-align: right; }
+.heading { display: flex; flex-wrap: wrap; align-items: flex-end; gap: .65rem 2.3rem; padding: clamp(1rem, 3vw, 2.5rem) 0 1.35rem; }
+h1, h2, p { margin: 0; }
+h1, h2 { font-family: Georgia, serif; letter-spacing: -.07em; line-height: 1.02; }
+h1 { font-size: clamp(3rem, 9.5vw, 8.4rem); }
+.heading p { max-width: 29ch; padding-bottom: .3rem; }
+.gallery { display: grid; grid-template-columns: minmax(0, 3.5fr) minmax(180px, 1fr); gap: clamp(1.1rem, 4vw, 3.5rem); padding-bottom: 2rem; align-items: start; }
+.viewer { background: #2a1a81; padding: .52rem; }
+canvas { display: block; width: 100%; height: auto; background: #4f2691; cursor: crosshair; touch-action: none; }
+.controls, .navigation { display: flex; flex-wrap: wrap; gap: .4rem; }
+.controls { padding: .52rem .15rem .12rem; }
+button { font: inherit; font-size: .9rem; background: #2a1a81; color: #fff2ce; border: 1px solid #c1a8ff; padding: .5rem .72rem; cursor: pointer; }
+button[aria-pressed="true"], button:hover { background: #fff2ce; color: #2a1a81; }
+:focus-visible { outline: 3px solid #201a49; outline-offset: 3px; }
+.controls :focus-visible { outline-color: #ffdf63; }
+.caption { padding-top: .35rem; }
+.caption h2 { font-size: clamp(1.8rem, 4vw, 3.4rem); margin: .75rem 0 .4rem; }
+.caption p { max-width: 38ch; }
+.credit { margin-top: 1.4rem; font-size: .86rem; }
+.sr-only { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
+@media (max-width: 710px) { .gallery { grid-template-columns: 1fr; } }
